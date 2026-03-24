@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F2A2B3C4D5E6000000000001 /* ChaatGPTApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000001 /* ChaatGPTApp.swift */; };
+		F2A2B3C4D5E6000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000002 /* ContentView.swift */; };
+		F2A2B3C4D5E6000000000003 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000003 /* Recipe.swift */; };
+		F2A2B3C4D5E6000000000004 /* ShoppingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000004 /* ShoppingItem.swift */; };
+		F2A2B3C4D5E6000000000005 /* IngredientsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000005 /* IngredientsViewModel.swift */; };
+		F2A2B3C4D5E6000000000006 /* RecipesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000006 /* RecipesViewModel.swift */; };
+		F2A2B3C4D5E6000000000007 /* ShoppingListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000007 /* ShoppingListViewModel.swift */; };
+		F2A2B3C4D5E6000000000008 /* IngredientsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000008 /* IngredientsView.swift */; };
+		F2A2B3C4D5E6000000000009 /* RecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000009 /* RecipesView.swift */; };
+		F2A2B3C4D5E600000000000A /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000A /* RecipeDetailView.swift */; };
+		F2A2B3C4D5E600000000000B /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000B /* ShoppingListView.swift */; };
+		F2A2B3C4D5E600000000000C /* ChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000C /* ChipView.swift */; };
+		F2A2B3C4D5E600000000000D /* MaterialCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000D /* MaterialCard.swift */; };
+		F2A2B3C4D5E600000000000E /* RecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000E /* RecipeCard.swift */; };
+		F2A2B3C4D5E600000000000F /* MaterialButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E600000000000F /* MaterialButton.swift */; };
+		F2A2B3C4D5E6000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000010 /* SettingsView.swift */; };
+		F2A2B3C4D5E6000000000011 /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000011 /* ClaudeService.swift */; };
+		F2A2B3C4D5E6000000000012 /* RecipeDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000012 /* RecipeDataService.swift */; };
+		F2A2B3C4D5E6000000000013 /* MaterialTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000013 /* MaterialTheme.swift */; };
+		F2A2B3C4D5E6000000000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6000000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F1A2B3C4D5E6000000000001 /* ChaatGPTApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChaatGPTApp.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000003 /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000004 /* ShoppingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingItem.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000005 /* IngredientsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientsViewModel.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000006 /* RecipesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesViewModel.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000007 /* ShoppingListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListViewModel.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000008 /* IngredientsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientsView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000009 /* RecipesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000A /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000B /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000C /* ChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChipView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000D /* MaterialCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialCard.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000E /* RecipeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCard.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E600000000000F /* MaterialButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialButton.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000011 /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000012 /* RecipeDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDataService.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000013 /* MaterialTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialTheme.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F1A2B3C4D5E6000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F6A2B3C4D5E6000000000001 /* ChaatGPT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChaatGPT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4A2B3C4D5E6000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F3A2B3C4D5E6000000000001 /* MainGroup */ = {
+			isa = PBXGroup;
+			children = (
+				F3A2B3C4D5E6000000000002 /* ChaatGPT */,
+				F3A2B3C4D5E600000000000C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000002 /* ChaatGPT */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000001 /* ChaatGPTApp.swift */,
+				F1A2B3C4D5E6000000000002 /* ContentView.swift */,
+				F3A2B3C4D5E6000000000003 /* Models */,
+				F3A2B3C4D5E6000000000004 /* ViewModels */,
+				F3A2B3C4D5E6000000000005 /* Views */,
+				F3A2B3C4D5E600000000000A /* Services */,
+				F3A2B3C4D5E600000000000B /* Theme */,
+				F1A2B3C4D5E6000000000015 /* Assets.xcassets */,
+				F1A2B3C4D5E6000000000014 /* Info.plist */,
+			);
+			path = ChaatGPT;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000003 /* Recipe.swift */,
+				F1A2B3C4D5E6000000000004 /* ShoppingItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000004 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000005 /* IngredientsViewModel.swift */,
+				F1A2B3C4D5E6000000000006 /* RecipesViewModel.swift */,
+				F1A2B3C4D5E6000000000007 /* ShoppingListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F3A2B3C4D5E6000000000006 /* Ingredients */,
+				F3A2B3C4D5E6000000000007 /* Recipes */,
+				F3A2B3C4D5E6000000000008 /* Shopping */,
+				F3A2B3C4D5E6000000000009 /* Components */,
+				F1A2B3C4D5E6000000000010 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000006 /* Ingredients */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000008 /* IngredientsView.swift */,
+			);
+			path = Ingredients;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000007 /* Recipes */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000009 /* RecipesView.swift */,
+				F1A2B3C4D5E600000000000A /* RecipeDetailView.swift */,
+			);
+			path = Recipes;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000008 /* Shopping */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E600000000000B /* ShoppingListView.swift */,
+			);
+			path = Shopping;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E6000000000009 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E600000000000C /* ChipView.swift */,
+				F1A2B3C4D5E600000000000D /* MaterialCard.swift */,
+				F1A2B3C4D5E600000000000E /* RecipeCard.swift */,
+				F1A2B3C4D5E600000000000F /* MaterialButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E600000000000A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000011 /* ClaudeService.swift */,
+				F1A2B3C4D5E6000000000012 /* RecipeDataService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E600000000000B /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2B3C4D5E6000000000013 /* MaterialTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		F3A2B3C4D5E600000000000C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6A2B3C4D5E6000000000001 /* ChaatGPT.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4A2B3C4D5E6000000000001 /* ChaatGPT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5A2B3C4D5E6000000000006 /* Build configuration list for PBXNativeTarget "ChaatGPT" */;
+			buildPhases = (
+				F4A2B3C4D5E6000000000002 /* Sources */,
+				F4A2B3C4D5E6000000000003 /* Resources */,
+				F4A2B3C4D5E6000000000004 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChaatGPT;
+			productName = ChaatGPT;
+			productReference = F6A2B3C4D5E6000000000001 /* ChaatGPT.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4A2B3C4D5E6000000000005 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F4A2B3C4D5E6000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F5A2B3C4D5E6000000000005 /* Build configuration list for PBXProject "ChaatGPT" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F3A2B3C4D5E6000000000001;
+			productRefGroup = F3A2B3C4D5E600000000000C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4A2B3C4D5E6000000000001 /* ChaatGPT */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4A2B3C4D5E6000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2A2B3C4D5E6000000000015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4A2B3C4D5E6000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2A2B3C4D5E6000000000001 /* ChaatGPTApp.swift in Sources */,
+				F2A2B3C4D5E6000000000002 /* ContentView.swift in Sources */,
+				F2A2B3C4D5E6000000000003 /* Recipe.swift in Sources */,
+				F2A2B3C4D5E6000000000004 /* ShoppingItem.swift in Sources */,
+				F2A2B3C4D5E6000000000005 /* IngredientsViewModel.swift in Sources */,
+				F2A2B3C4D5E6000000000006 /* RecipesViewModel.swift in Sources */,
+				F2A2B3C4D5E6000000000007 /* ShoppingListViewModel.swift in Sources */,
+				F2A2B3C4D5E6000000000008 /* IngredientsView.swift in Sources */,
+				F2A2B3C4D5E6000000000009 /* RecipesView.swift in Sources */,
+				F2A2B3C4D5E600000000000A /* RecipeDetailView.swift in Sources */,
+				F2A2B3C4D5E600000000000B /* ShoppingListView.swift in Sources */,
+				F2A2B3C4D5E600000000000C /* ChipView.swift in Sources */,
+				F2A2B3C4D5E600000000000D /* MaterialCard.swift in Sources */,
+				F2A2B3C4D5E600000000000E /* RecipeCard.swift in Sources */,
+				F2A2B3C4D5E600000000000F /* MaterialButton.swift in Sources */,
+				F2A2B3C4D5E6000000000010 /* SettingsView.swift in Sources */,
+				F2A2B3C4D5E6000000000011 /* ClaudeService.swift in Sources */,
+				F2A2B3C4D5E6000000000012 /* RecipeDataService.swift in Sources */,
+				F2A2B3C4D5E6000000000013 /* MaterialTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F5A2B3C4D5E6000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F5A2B3C4D5E6000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5A2B3C4D5E6000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChaatGPT/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chaatgpt.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F5A2B3C4D5E6000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChaatGPT/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chaatgpt.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F5A2B3C4D5E6000000000005 /* Build configuration list for PBXProject "ChaatGPT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A2B3C4D5E6000000000001 /* Debug */,
+				F5A2B3C4D5E6000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5A2B3C4D5E6000000000006 /* Build configuration list for PBXNativeTarget "ChaatGPT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A2B3C4D5E6000000000003 /* Debug */,
+				F5A2B3C4D5E6000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = F4A2B3C4D5E6000000000005 /* Project object */;
+}
